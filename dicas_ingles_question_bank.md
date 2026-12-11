@@ -1,8 +1,8 @@
 # Dicas para entender o inglês do question_bank.md
 
-Guia de apoio para ler as questões de [question_bank.md](question_bank.md) e [question_bank_server.md](question_bank_server.md) (e as da prova real) sem perder tempo com o idioma.
+Guia de apoio para ler as questões de [question_bank.md](question_bank.md), [question_bank_server.md](question_bank_server.md) e [question_bank_terminology.md](question_bank_terminology.md) (e as da prova real) sem perder tempo com o idioma.
 
-Traduções: [question_bank_pt.md](question_bank_pt.md), [question_bank_answers_pt.md](question_bank_answers_pt.md), [question_bank_server_pt.md](question_bank_server_pt.md) e [question_bank_server_answers_pt.md](question_bank_server_answers_pt.md).
+Traduções: [question_bank_pt.md](question_bank_pt.md), [question_bank_answers_pt.md](question_bank_answers_pt.md), [question_bank_server_pt.md](question_bank_server_pt.md), [question_bank_server_answers_pt.md](question_bank_server_answers_pt.md), [question_bank_terminology_pt.md](question_bank_terminology_pt.md) e [question_bank_terminology_answers_pt.md](question_bank_terminology_answers_pt.md).
 
 ---
 
@@ -297,7 +297,36 @@ Ajuda a escolher entre recursos de **pedido** e de **evento**:
 
 ---
 
-## 11. Exemplo de leitura comentada
+## 11. Vocabulário das questões de terminologia e perfis (Q201–Q250)
+
+| Inglês | Português | Questão |
+|---|---|---|
+| declare the existence of | declarar a existência de | Q201 |
+| descendants / is subsumed by | descendentes / é subsumido por (está abaixo na hierarquia) | Q204, Q224 |
+| take precedence | prevalecer, ter prioridade | Q205 |
+| top-level codes | códigos de nível mais alto | Q206 |
+| edition / release | edição / versão lançada | Q208 |
+| pick list | lista de opções para escolher | Q209 |
+| supplement | complemento, suplemento | Q211 |
+| namespace | espaço de nomes | Q212 |
+| encouraged / required to | incentivado / obrigado a | Q213 |
+| strongest / weakest | mais forte / mais fraco | Q214 |
+| suitable for | adequado para | Q216 |
+| subset | subconjunto | Q217, Q233 |
+| as seen, selected or said | como foi visto, selecionado ou dito | Q220 |
+| type-ahead | autocompletar | Q223 |
+| derive from / derivation | derivar de / derivação | Q229, Q230 |
+| differential / snapshot | diferencial (só as mudanças) / retrato completo | Q231 |
+| narrow / restrict | estreitar / restringir | Q233, Q234 |
+| pattern / fixed | padrão (pode ter mais) / fixo (exatamente igual) | Q235 |
+| slice / slicing / discriminator | fatia / fatiamento / discriminador | Q239–Q243 |
+| told apart | diferenciados, distinguidos | Q240 |
+| sub-extension | subextensão | Q247 |
+| package / dependencies | pacote / dependências | Q250 |
+
+---
+
+## 12. Exemplo de leitura comentada
 
 > **Q86.** A client that authenticated successfully receives 403 Forbidden when it tries to create an Observation. What is the most likely cause?
 

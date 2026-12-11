@@ -14,6 +14,8 @@ Original em inglês: [question_bank_server.md](question_bank_server.md).
 | 4D | Operações | 183–189 |
 | 4E | Formatos, cabeçalhos, segurança e comportamento da busca | 190–200 |
 
+**Continuação:** as questões 201–250, sobre terminologia e perfis, estão em [question_bank_terminology_pt.md](question_bank_terminology_pt.md).
+
 **Formato:** igual ao da prova real: múltipla escolha, uma única melhor resposta, sem consulta, FHIR R4.
 
 **Respostas:** em [question_bank_server_answers_pt.md](question_bank_server_answers_pt.md) (tradução) e [question_bank_server_answers.md](question_bank_server_answers.md) (original), com uma justificativa e a página da especificação R4 para cada uma.

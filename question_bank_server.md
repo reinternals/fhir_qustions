@@ -10,6 +10,8 @@
 | 4D | Operations | 183–189 |
 | 4E | Formats, headers, security and search behavior | 190–200 |
 
+**Continued in:** questions 201–250, on terminology and profiles, are in [question_bank_terminology.md](question_bank_terminology.md).
+
 **Format:** same as the real exam: multiple choice, one best answer, closed book, FHIR R4.
 
 **Answers:** in [question_bank_server_answers.md](question_bank_server_answers.md), with a rationale and the R4 spec page for each one.

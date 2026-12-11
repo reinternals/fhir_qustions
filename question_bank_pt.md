@@ -16,7 +16,7 @@ Original em inglês: [question_bank.md](question_bank.md).
 A prova real tem 100 questões em 3 horas (1,8 min por questão) e nota mínima de 60%.
 Para simulá-la, faça as 100 questões de uma vez, com um cronômetro de 3 horas.
 
-**Continuação:** as questões 151–200, sobre o servidor FHIR, estão em [question_bank_server_pt.md](question_bank_server_pt.md).
+**Continuação:** as questões 151–200, sobre o servidor FHIR, estão em [question_bank_server_pt.md](question_bank_server_pt.md), e as 201–250, sobre terminologia e perfis, em [question_bank_terminology_pt.md](question_bank_terminology_pt.md).
 
 **Respostas:** em [question_bank_answers_pt.md](question_bank_answers_pt.md) (tradução) e [question_bank_answers.md](question_bank_answers.md) (original), com uma justificativa e a página da especificação R4 para cada uma.
 
