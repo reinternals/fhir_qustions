@@ -4,6 +4,18 @@
 |---|---|---|---:|
 | FHIR Foundational Implementer (PT-BR) | [fhir_deck_pt.apkg](fhir_deck_pt.apkg) | [fhir_deck_pt.txt](fhir_deck_pt.txt) | 250 |
 | FHIR Foundational Implementer (EN) | [fhir_deck_en.apkg](fhir_deck_en.apkg) | [fhir_deck_en.txt](fhir_deck_en.txt) | 250 |
+| FHIR R4 Recursos - Scope and Usage (PT-BR) | [fhir_recursos_pt.apkg](fhir_recursos_pt.apkg) | [fhir_recursos_pt.txt](fhir_recursos_pt.txt) | 279 |
+
+## Deck de recursos (Scope and Usage)
+
+Gerado a partir de [recursos_fhir_r4_scope_and_usage.md](../recursos_fhir_r4_scope_and_usage.md), com os 146 recursos do FHIR R4. Há dois tipos de cartão:
+
+- **Nome → escopo** (146 cartões, tag `FHIR::Recursos::nome_para_escopo`): a frente mostra o recurso, com grupo, categoria e maturidade; o verso traz o Scope and Usage completo em PT-BR e o link da página R4.
+- **Escopo → nome** (133 cartões, tag `FHIR::Recursos::escopo_para_nome`): a frente mostra o primeiro parágrafo descritivo do recurso com o nome escondido (`[ ? ]`), e você responde qual é o recurso. Os 13 recursos que não têm texto descritivo na R4 só têm o cartão nome → escopo.
+
+As tags `FHIR::Recursos::<Grupo>::<Categoria>` (por exemplo `FHIR::Recursos::Clinical::Medications`) e `FHIR::Maturidade::N` permitem estudar por assunto ou só os recursos normativos. Para regenerar: `python anki/build_resources_deck.py`.
+
+## Decks de questões
 
 Cada cartão é uma questão dos bancos:
 
